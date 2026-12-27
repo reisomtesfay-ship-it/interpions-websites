@@ -1,0 +1,764 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inter-Pions Trading Share Company | ኢንተር-ፒዮንስ ትሬዲንግ አክሲዮን ማህበር</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Ethiopic:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --navy: #0f1f3d;
+      --navy-light: #1a3158;
+      --slate: #2b4269;
+      --gold: #c9a24b;
+      --gold-light: #e0be70;
+      --bg: #f6f7f9;
+      --surface: #ffffff;
+      --text: #1c2431;
+      --muted: #5a6577;
+      --border: #e1e5ec;
+      --radius: 12px;
+      --shadow: 0 8px 24px rgba(15, 31, 61, 0.08);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', 'Noto Sans Ethiopic', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    /* Sticky Header & Nav */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(15, 31, 61, 0.97);
+      backdrop-filter: blur(8px);
+      border-bottom: 2px solid var(--gold);
+    }
+    .nav-container {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0.9rem 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+      color: #fff;
+      text-decoration: none;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+    }
+    .brand-badge {
+      width: 38px;
+      height: 38px;
+      border-radius: 8px;
+      background: var(--gold);
+      color: var(--navy);
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 1rem;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      align-items: center;
+      gap: 1.25rem;
+      flex-wrap: wrap;
+    }
+    nav a {
+      color: #e6ecf5;
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+    nav a:hover { color: var(--gold-light); }
+    .lang-toggle {
+      display: inline-flex;
+      border: 1px solid rgba(255,255,255,0.28);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .lang-toggle button {
+      background: transparent;
+      color: #fff;
+      border: none;
+      padding: 0.35rem 0.85rem;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      font-family: inherit;
+      transition: background 0.2s, color 0.2s;
+    }
+    .lang-toggle button.active {
+      background: var(--gold);
+      color: var(--navy);
+    }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(135deg, #0b162b 0%, var(--navy) 55%, var(--slate) 100%);
+      color: #fff;
+      padding: 5rem 1.5rem 4.2rem;
+      text-align: center;
+    }
+    .hero-inner { max-width: 920px; margin: 0 auto; }
+    .hero-tagline {
+      color: var(--gold-light);
+      font-weight: 600;
+      font-size: 0.95rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 0.8rem;
+    }
+    .hero h1 {
+      font-size: clamp(2rem, 4.2vw, 3.1rem);
+      line-height: 1.2;
+      margin-bottom: 1.1rem;
+    }
+    .hero-pillars {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 0.65rem;
+      margin: 1.4rem 0 1.8rem;
+    }
+    .pill {
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(201, 162, 75, 0.45);
+      color: #f3f6fb;
+      padding: 0.4rem 0.95rem;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 500;
+    }
+    .hero p.lead {
+      font-size: 1.08rem;
+      color: #dce4f0;
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    /* Sections */
+    section { padding: 4rem 1.5rem; }
+    section.alt { background: #fff; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .container { max-width: 1140px; margin: 0 auto; }
+    .section-eyebrow {
+      color: #9e7b24;
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin-bottom: 0.4rem;
+    }
+    h2 {
+      font-size: clamp(1.6rem, 3vw, 2.2rem);
+      color: var(--navy);
+      margin-bottom: 0.75rem;
+    }
+    .section-intro {
+      color: var(--muted);
+      max-width: 780px;
+      margin-bottom: 2.2rem;
+      font-size: 1.02rem;
+    }
+
+    /* Grids & Cards */
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(235px, 1fr));
+      gap: 1.25rem;
+    }
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 1.35rem;
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.5rem;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.5rem;
+      box-shadow: var(--shadow);
+    }
+    .card .num {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: #9e7b24;
+      letter-spacing: 0.08em;
+      margin-bottom: 0.4rem;
+    }
+    .card h3, .card h4 {
+      color: var(--navy);
+      margin-bottom: 0.5rem;
+      font-size: 1.12rem;
+    }
+    .card p { color: var(--muted); font-size: 0.96rem; }
+
+    /* 7-Test Evaluation */
+    .test-box {
+      margin-top: 2.5rem;
+      background: var(--navy);
+      color: #fff;
+      border-radius: var(--radius);
+      padding: 2rem;
+    }
+    .test-box h3 { color: var(--gold-light); margin-bottom: 0.35rem; font-size: 1.35rem; }
+    .test-box > p { color: #d5dfef; margin-bottom: 1.5rem; }
+    .test-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+    }
+    .test-item {
+      background: rgba(255,255,255,0.07);
+      border: 1px solid rgba(255,255,255,0.14);
+      border-radius: 10px;
+      padding: 1rem;
+    }
+    .test-item span.badge {
+      display: inline-grid;
+      place-items: center;
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: var(--gold);
+      color: var(--navy);
+      font-weight: 800;
+      font-size: 0.85rem;
+      margin-bottom: 0.45rem;
+    }
+    .test-item strong { display: block; margin-bottom: 0.2rem; color: #fff; }
+    .test-item p { font-size: 0.88rem; color: #d6e0ee; }
+    .decisions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-top: 1.5rem;
+    }
+    .decisions span {
+      background: rgba(201,162,75,0.18);
+      border: 1px solid var(--gold);
+      color: var(--gold-light);
+      padding: 0.3rem 0.85rem;
+      border-radius: 6px;
+      font-weight: 700;
+      font-size: 0.82rem;
+      letter-spacing: 0.06em;
+    }
+
+    /* Outcome Bar */
+    .outcome-bar {
+      margin-top: 1.4rem;
+      background: #eef2f8;
+      border-left: 4px solid var(--gold);
+      padding: 1rem 1.2rem;
+      border-radius: 0 8px 8px 0;
+      font-weight: 600;
+      color: var(--navy);
+    }
+
+    /* Forms */
+    form .field-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1rem;
+      margin-bottom: 1rem;
+    }
+    label {
+      display: block;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--navy);
+      margin-bottom: 0.35rem;
+    }
+    input, textarea {
+      width: 100%;
+      padding: 0.65rem 0.8rem;
+      border: 1px solid #cbd3e0;
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 0.95rem;
+      background: #fff;
+      color: var(--text);
+    }
+    input:focus, textarea:focus {
+      outline: 2px solid var(--gold);
+      border-color: transparent;
+    }
+    textarea { min-height: 82px; resize: vertical; }
+    .btn {
+      display: inline-block;
+      background: var(--navy);
+      color: #fff;
+      border: none;
+      padding: 0.72rem 1.35rem;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      cursor: pointer;
+      font-family: inherit;
+      transition: background 0.2s;
+    }
+    .btn:hover { background: var(--navy-light); }
+    .btn-gold {
+      background: var(--gold);
+      color: var(--navy);
+    }
+    .btn-gold:hover { background: var(--gold-light); }
+    .note {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-top: 0.7rem;
+    }
+    pre#reportPreview {
+      background: #f0f3f8;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1rem;
+      white-space: pre-wrap;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.86rem;
+      color: var(--text);
+      margin: 0.85rem 0 1rem;
+      min-height: 110px;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--navy);
+      color: #dbe4f1;
+      text-align: center;
+      padding: 2.2rem 1.5rem;
+      border-top: 3px solid var(--gold);
+    }
+    footer strong { color: #fff; display: block; font-size: 1.05rem; margin-bottom: 0.25rem; }
+    footer p { font-size: 0.9rem; color: #b9c7db; }
+    .contact-line { margin-bottom: 0.75rem; }
+    .contact-line a { color: var(--navy); font-weight: 600; text-decoration: none; }
+    .contact-line a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+
+<!-- 1. Sticky Header -->
+<header>
+  <div class="nav-container">
+    <a href="#" class="brand">
+      <span class="brand-badge">IP</span>
+      <span data-i18n="brand_name">INTER-PIONS</span>
+    </a>
+    <nav>
+      <ul>
+        <li><a href="#who-we-are" data-i18n="nav_who">Who We Are</a></li>
+        <li><a href="#governance" data-i18n="nav_gov">Governance</a></li>
+        <li><a href="#strategic-focus" data-i18n="nav_focus">Strategic Focus</a></li>
+        <li><a href="#reports" data-i18n="nav_reports">Shareholder Reports</a></li>
+        <li><a href="#inquiries" data-i18n="nav_inquiries">Inquiries</a></li>
+      </ul>
+    </nav>
+    <div class="lang-toggle" role="group" aria-label="Language switch">
+      <button type="button" id="btnEn" class="active" onclick="setLang('en')">English</button>
+      <button type="button" id="btnAm" onclick="setLang('am')">አማርኛ</button>
+    </div>
+  </div>
+</header>
+
+<!-- 2. Hero Section -->
+<section class="hero">
+  <div class="hero-inner">
+    <div class="hero-tagline" data-i18n="hero_tagline">Building Trust. Creating Lasting Value.</div>
+    <h1 data-i18n="hero_title">Inter-Pions Trading Share Company</h1>
+    <div class="hero-pillars">
+      <span class="pill" data-i18n="pill_1">Grounded in trust</span>
+      <span class="pill" data-i18n="pill_2">Guided by discipline</span>
+      <span class="pill" data-i18n="pill_3">Clear institutional structure</span>
+      <span class="pill" data-i18n="pill_4">Measured by results</span>
+    </div>
+    <p class="lead" data-i18n="hero_lead">An Ethiopian share company building a strong institution through collective expertise, disciplined capital allocation, clear governance and carefully studied business opportunities.</p>
+  </div>
+</section>
+
+<!-- 3. Who We Are -->
+<section id="who-we-are">
+  <div class="container">
+    <div class="section-eyebrow" data-i18n="who_eyebrow">WHO WE ARE</div>
+    <h2 data-i18n="who_title">Institutional Foundations</h2>
+    <p class="section-intro" data-i18n="who_intro">Inter-Pions Trading Share Company brings together shareholder expertise, capital and professional experience. Established on Hidar 9, 2018 E.C., we aim to create lasting shareholder value through responsible investment, structured decisions and measurable results.</p>
+
+    <div class="grid-4">
+      <div class="card">
+        <div class="num" data-i18n="f1_num">01 · TRUST</div>
+        <h3 data-i18n="f1_title">Trust</h3>
+        <p data-i18n="f1_desc">Transparent relationships and responsible stewardship of shareholder capital.</p>
+      </div>
+      <div class="card">
+        <div class="num" data-i18n="f2_num">02 · EXPERTISE</div>
+        <h3 data-i18n="f2_title">Expertise</h3>
+        <p data-i18n="f2_desc">Collective knowledge and professional experience that strengthen business decisions.</p>
+      </div>
+      <div class="card">
+        <div class="num" data-i18n="f3_num">03 · DISCIPLINE</div>
+        <h3 data-i18n="f3_title">Discipline</h3>
+        <p data-i18n="f3_desc">Clear procedures, financial controls and accountability for results.</p>
+      </div>
+      <div class="card">
+        <div class="num" data-i18n="f4_num">04 · INSTITUTION</div>
+        <h3 data-i18n="f4_title">Institution</h3>
+        <p data-i18n="f4_desc">Sustainable systems that support long-term shareholder value.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. Governance & Discipline -->
+<section id="governance" class="alt">
+  <div class="container">
+    <div class="section-eyebrow" data-i18n="gov_eyebrow">GOVERNANCE &amp; DISCIPLINE</div>
+    <h2 data-i18n="gov_title">Governance and Accountability</h2>
+    <p class="section-intro" data-i18n="gov_intro">The seven-member Board provides strategic direction and financial oversight. The CEO coordinates operations and reports progress to the Board and shareholders through agreed channels.</p>
+
+    <div class="grid-4">
+      <div class="card">
+        <div class="num">R</div>
+        <h4 data-i18n="g1_title">Transparent Reporting</h4>
+        <p data-i18n="g1_desc">Track financial results, operations and next actions in a consistent report.</p>
+      </div>
+      <div class="card">
+        <div class="num">C</div>
+        <h4 data-i18n="g2_title">Compliance and Controls</h4>
+        <p data-i18n="g2_desc">Document transactions and monitor applicable obligations.</p>
+      </div>
+      <div class="card">
+        <div class="num">S</div>
+        <h4 data-i18n="g3_title">Clear Responsibilities</h4>
+        <p data-i18n="g3_desc">Shareholders exercise ownership rights, the Board oversees and management executes.</p>
+      </div>
+      <div class="card">
+        <div class="num">A</div>
+        <h4 data-i18n="g4_title">Audit and Accountability</h4>
+        <p data-i18n="g4_desc">Use financial review and documented decisions to strengthen accountability.</p>
+      </div>
+    </div>
+
+    <div class="test-box">
+      <h3 data-i18n="eval_title">The 7-Test Opportunity Evaluation</h3>
+      <p data-i18n="eval_sub">A structured approach to investment decisions.</p>
+      <div class="test-grid">
+        <div class="test-item"><span class="badge">1</span><strong data-i18n="t1_title">Strategic fit</strong><p data-i18n="t1_desc">Alignment with our direction and expertise.</p></div>
+        <div class="test-item"><span class="badge">2</span><strong data-i18n="t2_title">Market evidence</strong><p data-i18n="t2_desc">Customer needs and willingness to pay.</p></div>
+        <div class="test-item"><span class="badge">3</span><strong data-i18n="t3_title">Value chain</strong><p data-i18n="t3_desc">A useful position in the value chain.</p></div>
+        <div class="test-item"><span class="badge">4</span><strong data-i18n="t4_title">Operational feasibility</strong><p data-i18n="t4_desc">People, suppliers and resources.</p></div>
+        <div class="test-item"><span class="badge">5</span><strong data-i18n="t5_title">Business economics</strong><p data-i18n="t5_desc">Costs, returns and capital requirements.</p></div>
+        <div class="test-item"><span class="badge">6</span><strong data-i18n="t6_title">Governance and risk</strong><p data-i18n="t6_desc">Manageable financial and regulatory risks.</p></div>
+        <div class="test-item"><span class="badge">7</span><strong data-i18n="t7_title">Capacity for growth</strong><p data-i18n="t7_desc">Room to expand with available capacity.</p></div>
+      </div>
+      <div class="decisions">
+        <span data-i18n="d_build">BUILD</span>
+        <span data-i18n="d_buy">BUY</span>
+        <span data-i18n="d_partner">PARTNER</span>
+        <span data-i18n="d_invest">INVEST</span>
+        <span data-i18n="d_defer">DEFER</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. Strategic Focus -->
+<section id="strategic-focus">
+  <div class="container">
+    <div class="section-eyebrow" data-i18n="sf_eyebrow">STRATEGIC FOCUS</div>
+    <h2 data-i18n="sf_title">Our Growth Priorities &amp; Research Plan</h2>
+    <p class="section-intro" data-i18n="sf_intro">We connect shareholder expertise and capital with promising business opportunities through evidence-based feasibility studies.</p>
+
+    <div class="grid-3">
+      <div class="card">
+        <div class="num" data-i18n="r1_label">Research priority 1</div>
+        <h4 data-i18n="r1_title">Real Estate Development</h4>
+        <p data-i18n="r1_desc">Assess market demand, affordability, suitable locations, land status, development costs, financing and expected returns. Explore direct development, landowner partnerships and investor partnerships.</p>
+      </div>
+      <div class="card">
+        <div class="num" data-i18n="r2_label">Research priority 2</div>
+        <h4 data-i18n="r2_title">Dairy Farming &amp; Agro-processing</h4>
+        <p data-i18n="r2_desc">Evaluate production potential, raw-material supply, market demand, distribution, processing options, investment costs and returns. Larger processing investments follow further study and approval.</p>
+      </div>
+      <div class="card">
+        <div class="num" data-i18n="r3_label">Market screening</div>
+        <h4 data-i18n="r3_title">Energy &amp; Technology</h4>
+        <p data-i18n="r3_desc">Monitor markets, identify opportunities and explore strategic partnerships for future consideration.</p>
+      </div>
+    </div>
+
+    <div class="outcome-bar" data-i18n="sf_outcome">Outcome — evidence-based business cases for informed Board and shareholder decisions.</div>
+  </div>
+</section>
+
+<!-- 6. Shareholder Reporting -->
+<section id="reports" class="alt">
+  <div class="container">
+    <div class="section-eyebrow" data-i18n="rep_eyebrow">SHAREHOLDER INFORMATION</div>
+    <h2 data-i18n="rep_title">Shareholder Reporting</h2>
+    <p class="section-intro" data-i18n="rep_intro">Prepare a consistent periodic report on operations, financial results and decisions. Download the completed report for review and sharing.</p>
+
+    <div class="card">
+      <form id="reportForm">
+        <div class="field-grid">
+          <div><label for="repPeriod" data-i18n="lbl_period">Reporting period</label><input id="repPeriod" type="text" /></div>
+          <div><label for="repDate" data-i18n="lbl_date">Report date</label><input id="repDate" type="date" /></div>
+          <div><label for="repRev" data-i18n="lbl_rev">Revenue (ETB)</label><input id="repRev" type="number" step="0.01" /></div>
+          <div><label for="repExp" data-i18n="lbl_exp">Expenses (ETB)</label><input id="repExp" type="number" step="0.01" /></div>
+          <div><label for="repPl" data-i18n="lbl_pl">Profit or loss (ETB)</label><input id="repPl" type="number" step="0.01" /></div>
+          <div><label for="repCash" data-i18n="lbl_cash">Closing cash (ETB)</label><input id="repCash" type="number" step="0.01" /></div>
+        </div>
+        <div class="field-grid">
+          <div><label for="repCattle" data-i18n="lbl_cattle">Cattle results: animals, sales and costs</label><textarea id="repCattle"></textarea></div>
+          <div><label for="repStudy" data-i18n="lbl_study">Real estate, dairy and agro-processing study progress</label><textarea id="repStudy"></textarea></div>
+          <div><label for="repDec" data-i18n="lbl_dec">Key decisions and approvals</label><textarea id="repDec"></textarea></div>
+          <div><label for="repRisks" data-i18n="lbl_risks">Risks and issues</label><textarea id="repRisks"></textarea></div>
+        </div>
+        <div style="margin-bottom: 1rem;">
+          <label for="repNext" data-i18n="lbl_next">Next actions, responsible roles and deadlines</label>
+          <textarea id="repNext"></textarea>
+        </div>
+        <button type="button" class="btn" onclick="prepareReport()" data-i18n="btn_prepare">Prepare report</button>
+        <p class="note" data-i18n="rep_note">Entries stay in this page until you refresh or close it. Nothing is sent or saved automatically. Leave out confidential information from public reports.</p>
+      </form>
+
+      <div style="margin-top: 1.5rem;">
+        <h3 data-i18n="rep_preview_title">Report preview</h3>
+        <pre id="reportPreview"></pre>
+        <button type="button" class="btn btn-gold" onclick="downloadReport()" data-i18n="btn_download">Download report</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 7. Inquiries -->
+<section id="inquiries">
+  <div class="container">
+    <div class="section-eyebrow" data-i18n="inq_eyebrow">STAKEHOLDER &amp; PARTNERSHIP INQUIRIES</div>
+    <h2 data-i18n="inq_title">Connect With Inter-Pions</h2>
+    <p class="section-intro" data-i18n="inq_intro">We welcome partnership and investment inquiries from shareholders, landowners, suppliers and investors.</p>
+
+    <div class="grid-2">
+      <div class="card">
+        <h3 data-i18n="ceo_office">CEO’s Office</h3>
+        <p class="contact-line"><strong data-i18n="lbl_email_contact">Email:</strong> <a href="mailto:info@inter-pions.com">info@inter-pions.com</a></p>
+        <p class="contact-line"><strong data-i18n="lbl_phone_contact">Phone:</strong> <a href="tel:+251999670505">+251 99 967 0505</a></p>
+        <p class="contact-line"><strong data-i18n="lbl_office_contact">Office:</strong> <span data-i18n="office_addr">Adwa Square, Addis Ababa, Ethiopia</span></p>
+      </div>
+
+      <div class="card">
+        <form id="inquiryForm" onsubmit="openEmailDraft(event)">
+          <div style="margin-bottom:0.8rem;"><label for="inqName" data-i18n="lbl_name">Name</label><input id="inqName" type="text" required /></div>
+          <div style="margin-bottom:0.8rem;"><label for="inqPhone" data-i18n="lbl_phone">Phone</label><input id="inqPhone" type="text" /></div>
+          <div style="margin-bottom:0.8rem;"><label for="inqOrg" data-i18n="lbl_org">Organization</label><input id="inqOrg" type="text" /></div>
+          <div style="margin-bottom:1rem;"><label for="inqMsg" data-i18n="lbl_msg">Inquiry</label><textarea id="inqMsg" required></textarea></div>
+          <button type="submit" class="btn btn-gold" data-i18n="btn_draft">Open Email Draft</button>
+          <p class="note" data-i18n="inq_note">Review and send the message from your email application.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 8. Footer -->
+<footer>
+  <strong data-i18n="foot_name">INTER-PIONS TRADING SHARE COMPANY</strong>
+  <p data-i18n="foot_tagline">Building Trust. Creating Lasting Value.</p>
+  <p style="margin-top:0.35rem; font-size:0.82rem;" data-i18n="foot_note">Website prepared for Board discussion and approval before public launch.</p>
+</footer>
+
+<script>
+  const i18n = {
+    en: {
+      brand_name: "INTER-PIONS",
+      nav_who: "Who We Are", nav_gov: "Governance", nav_focus: "Strategic Focus", nav_reports: "Shareholder Reports", nav_inquiries: "Inquiries",
+      hero_tagline: "Building Trust. Creating Lasting Value.",
+      hero_title: "Inter-Pions Trading Share Company",
+      pill_1: "Grounded in trust", pill_2: "Guided by discipline", pill_3: "Clear institutional structure", pill_4: "Measured by results",
+      hero_lead: "An Ethiopian share company building a strong institution through collective expertise, disciplined capital allocation, clear governance and carefully studied business opportunities.",
+      who_eyebrow: "WHO WE ARE", who_title: "Institutional Foundations",
+      who_intro: "Inter-Pions Trading Share Company brings together shareholder expertise, capital and professional experience. Established on Hidar 9, 2018 E.C., we aim to create lasting shareholder value through responsible investment, structured decisions and measurable results.",
+      f1_num: "01 · TRUST", f1_title: "Trust", f1_desc: "Transparent relationships and responsible stewardship of shareholder capital.",
+      f2_num: "02 · EXPERTISE", f2_title: "Expertise", f2_desc: "Collective knowledge and professional experience that strengthen business decisions.",
+      f3_num: "03 · DISCIPLINE", f3_title: "Discipline", f3_desc: "Clear procedures, financial controls and accountability for results.",
+      f4_num: "04 · INSTITUTION", f4_title: "Institution", f4_desc: "Sustainable systems that support long-term shareholder value.",
+      gov_eyebrow: "GOVERNANCE & DISCIPLINE", gov_title: "Governance and Accountability",
+      gov_intro: "The seven-member Board provides strategic direction and financial oversight. The CEO coordinates operations and reports progress to the Board and shareholders through agreed channels.",
+      g1_title: "Transparent Reporting", g1_desc: "Track financial results, operations and next actions in a consistent report.",
+      g2_title: "Compliance and Controls", g2_desc: "Document transactions and monitor applicable obligations.",
+      g3_title: "Clear Responsibilities", g3_desc: "Shareholders exercise ownership rights, the Board oversees and management executes.",
+      g4_title: "Audit and Accountability", g4_desc: "Use financial review and documented decisions to strengthen accountability.",
+      eval_title: "The 7-Test Opportunity Evaluation", eval_sub: "A structured approach to investment decisions.",
+      t1_title: "Strategic fit", t1_desc: "Alignment with our direction and expertise.",
+      t2_title: "Market evidence", t2_desc: "Customer needs and willingness to pay.",
+      t3_title: "Value chain", t3_desc: "A useful position in the value chain.",
+      t4_title: "Operational feasibility", t4_desc: "People, suppliers and resources.",
+      t5_title: "Business economics", t5_desc: "Costs, returns and capital requirements.",
+      t6_title: "Governance and risk", t6_desc: "Manageable financial and regulatory risks.",
+      t7_title: "Capacity for growth", t7_desc: "Room to expand with available capacity.",
+      d_build: "BUILD", d_buy: "BUY", d_partner: "PARTNER", d_invest: "INVEST", d_defer: "DEFER",
+      sf_eyebrow: "STRATEGIC FOCUS", sf_title: "Our Growth Priorities & Research Plan",
+      sf_intro: "We connect shareholder expertise and capital with promising business opportunities through evidence-based feasibility studies.",
+      r1_label: "Research priority 1", r1_title: "Real Estate Development",
+      r1_desc: "Assess market demand, affordability, suitable locations, land status, development costs, financing and expected returns. Explore direct development, landowner partnerships and investor partnerships.",
+      r2_label: "Research priority 2", r2_title: "Dairy Farming & Agro-processing",
+      r2_desc: "Evaluate production potential, raw-material supply, market demand, distribution, processing options, investment costs and returns. Larger processing investments follow further study and approval.",
+      r3_label: "Market screening", r3_title: "Energy & Technology",
+      r3_desc: "Monitor markets, identify opportunities and explore strategic partnerships for future consideration.",
+      sf_outcome: "Outcome — evidence-based business cases for informed Board and shareholder decisions.",
+      rep_eyebrow: "SHAREHOLDER INFORMATION", rep_title: "Shareholder Reporting",
+      rep_intro: "Prepare a consistent periodic report on operations, financial results and decisions. Download the completed report for review and sharing.",
+      lbl_period: "Reporting period", lbl_date: "Report date", lbl_rev: "Revenue (ETB)", lbl_exp: "Expenses (ETB)", lbl_pl: "Profit or loss (ETB)", lbl_cash: "Closing cash (ETB)",
+      lbl_cattle: "Cattle results: animals, sales and costs", lbl_study: "Real estate, dairy and agro-processing study progress", lbl_dec: "Key decisions and approvals", lbl_risks: "Risks and issues", lbl_next: "Next actions, responsible roles and deadlines",
+      btn_prepare: "Prepare report", rep_note: "Entries stay in this page until you refresh or close it. Nothing is sent or saved automatically. Leave out confidential information from public reports.",
+      rep_preview_title: "Report preview", btn_download: "Download report",
+      inq_eyebrow: "STAKEHOLDER & PARTNERSHIP INQUIRIES", inq_title: "Connect With Inter-Pions",
+      inq_intro: "We welcome partnership and investment inquiries from shareholders, landowners, suppliers and investors.",
+      ceo_office: "CEO’s Office", lbl_email_contact: "Email:", lbl_phone_contact: "Phone:", lbl_office_contact: "Office:",
+      office_addr: "Adwa Square, Addis Ababa, Ethiopia",
+      lbl_name: "Name", lbl_phone: "Phone", lbl_org: "Organization", lbl_msg: "Inquiry", btn_draft: "Open Email Draft",
+      inq_note: "Review and send the message from your email application.",
+      foot_name: "INTER-PIONS TRADING SHARE COMPANY", foot_tagline: "Building Trust. Creating Lasting Value.",
+      foot_note: "Website prepared for Board discussion and approval before public launch."
+    },
+    am: {
+      brand_name: "ኢንተር-ፒዮንስ",
+      nav_who: "እኛ ማን ነን", nav_gov: "አስተዳደር", nav_focus: "ስትራቴጂካዊ ትኩረት", nav_reports: "የባለአክሲዮኖች ሪፖርት", nav_inquiries: "ጥያቄዎች",
+      hero_tagline: "እምነትን እንገነባለን። ዘላቂ እሴትን እንፈጥራለን።",
+      hero_title: "ኢንተር-ፒዮንስ ትሬዲንግ አክሲዮን ማህበር",
+      pill_1: "በእምነት ላይ የተመሰረተ", pill_2: "በዲሲፕሊን የሚመራ", pill_3: "ግልጽ ተቋማዊ መዋቅር", pill_4: "በውጤት የሚለካ",
+      hero_lead: "በጋራ እውቀት፣ በዲሲፕሊን የተመራ ካፒታል አጠቃቀም፣ ግልጽ አስተዳደር እና በጥንቃቄ በተጠኑ የንግድ ዕድሎች ጠንካራ ተቋም የሚገነባ የኢትዮጵያ አክሲዮን ማህበር።",
+      who_eyebrow: "እኛ ማን ነን", who_title: "ተቋማዊ መሰረቶች",
+      who_intro: "ኢንተር-ፒዮንስ ትሬዲንግ አክሲዮን ማህበር የባለአክሲዮኖችን እውቀት፣ ካፒታል እና ሙያዊ ልምድ ያዋህዳል። ህዳር 9፣ 2018 ዓ.ም. የተመሰረተ ሲሆን በኃላፊነት በተሞላ ኢንቨስትመንት፣ በተዋቀሩ ውሳኔዎች እና በሚለኩ ውጤቶች ዘላቂ የባለአክሲዮን እሴት ለመፍጠር እንሰራለን።",
+      f1_num: "01 · እምነት", f1_title: "እምነት", f1_desc: "ግልጽ ግንኙነቶች እና የባለአክሲዮኖች ካፒታል ኃላፊነት የተሞላበት አያያዝ።",
+      f2_num: "02 · እውቀት", f2_title: "እውቀት", f2_desc: "የንግድ ውሳኔዎችን የሚያጠናክር የጋራ እውቀት እና ሙያዊ ልምድ።",
+      f3_num: "03 · ዲሲፕሊን", f3_title: "ዲሲፕሊን", f3_desc: "ግልጽ አሰራሮች፣ የፋይናንስ ቁጥጥሮች እና ለውጤት ተጠያቂነት።",
+      f4_num: "04 · ተቋም", f4_title: "ተቋም", f4_desc: "የረጅም ጊዜ የባለአክሲዮን እሴትን የሚደግፉ ዘላቂ ስርዓቶች።",
+      gov_eyebrow: "አስተዳደር እና ዲሲፕሊን", gov_title: "አስተዳደር እና ተጠያቂነት",
+      gov_intro: "ሰባት አባላት ያሉት ቦርድ ስትራቴጂካዊ አቅጣጫ እና የፋይናንስ ቁጥጥር ያደርጋል። ዋና ስራ አስፈጻሚው ስራዎችን በማስተባበር በስምምነት በተቀመጡ መንገዶች ለቦርዱ እና ለባለአክሲዮኖች ሪፖርት ያቀርባል።",
+      g1_title: "ግልጽ ሪፖርት አቀራረብ", g1_desc: "የፋይናንስ ውጤቶችን፣ ስራዎችን እና ቀጣይ እርምጃዎችን በወጥ ሪፖርት መከታተል።",
+      g2_title: "ተገዢነት እና ቁጥጥር", g2_desc: "ግብይቶችን መመዝገብ እና የሚመለከታቸውን ግዴታዎች መከታተል።",
+      g3_title: "ግልጽ ኃላፊነቶች", g3_desc: "ባለአክሲዮኖች የባለቤትነት መብታቸውን ይጠቀማሉ፣ ቦርዱ ይቆጣጠራል፣ ማኔጅመንቱ ያስፈጽማል።",
+      g4_title: "ኦዲት እና ተጠያቂነት", g4_desc: "ተጠያቂነትን ለማጠናከር የፋይናንስ ግምገማ እና የተመዘገቡ ውሳኔዎችን መጠቀም።",
+      eval_title: "የ7-መስፈርት የዕድል ግምገማ", eval_sub: "ለኢንቨስትመንት ውሳኔዎች የተዋቀረ አቀራረብ።",
+      t1_title: "ስትራቴጂካዊ ተስማሚነት", t1_desc: "ከአቅጣጫችን እና ከእውቀታችን ጋር መጣጣም።",
+      t2_title: "የገበያ ማስረጃ", t2_desc: "የደንበኞች ፍላጎት እና የመክፈል ፍላጎት።",
+      t3_title: "የእሴት ሰንሰለት", t3_desc: "በእሴት ሰንሰለቱ ውስጥ ጠቃሚ ቦታ።",
+      t4_title: "የስራ አዋጭነት", t4_desc: "ሰዎች፣ አቅራቢዎች እና ሀብቶች።",
+      t5_title: "የንግድ ኢኮኖሚክስ", t5_desc: "ወጪዎች፣ ገቢዎች እና የካፒታል ፍላጎቶች።",
+      t6_title: "አስተዳደር እና ስጋት", t6_desc: "ሊቆጣጠሩ የሚችሉ የፋይናንስ እና የቁጥጥር ስጋቶች።",
+      t7_title: "የእድገት አቅም", t7_desc: "ባለው አቅም የመስፋፋት ዕድል።",
+      d_build: "መገንባት (BUILD)", d_buy: "መግዛት (BUY)", d_partner: "አጋርነት (PARTNER)", d_invest: "ኢንቨስት ማድረግ (INVEST)", d_defer: "ማዘግየት (DEFER)",
+      sf_eyebrow: "ስትራቴጂካዊ ትኩረት", sf_title: "የእድገት ቅድሚያዎቻችን እና የጥናት እቅድ",
+      sf_intro: "በማስረጃ ላይ በተመሰረቱ የአዋጭነት ጥናቶች የባለአክሲዮኖችን እውቀት እና ካፒታል ከተስፋ ሰጪ የንግድ ዕድሎች ጋር እናገናኛለን።",
+      r1_label: "የጥናት ቅድሚያ 1", r1_title: "የሪል እስቴት ልማት",
+      r1_desc: "የገበያ ፍላጎትን፣ ተመጣጣኝነትን፣ ተስማሚ ቦታዎችን፣ የመሬት ሁኔታን፣ የልማት ወጪዎችን፣ ፋይናንስን እና የሚጠበቁ ትርፎችን መገምገም። ቀጥተኛ ልማት፣ ከመሬት ባለቤቶች እና ከኢንቨስተሮች ጋር አጋርነትን ማሰስ።",
+      r2_label: "የጥናት ቅድሚያ 2", r2_title: "የወተት እርባታ እና አግሮ-ፕሮሰሲንግ",
+      r2_desc: "የምርት አቅምን፣ የጥሬ ዕቃ አቅርቦትን፣ የገበያ ፍላጎትን፣ ስርጭትን፣ የማቀነባበሪያ አማራጮችን፣ የኢንቨስትመንት ወጪዎችን እና ትርፎችን መገምገም። ትላልቅ የማቀነባበሪያ ኢንቨስትመንቶች ተጨማሪ ጥናትና ማጽደቂያ ይከተላሉ።",
+      r3_label: "የገበያ ምርመራ", r3_title: "ኢነርጂ እና ቴክኖሎጂ",
+      r3_desc: "ለወደፊት ግምት ገበያዎችን መከታተል፣ ዕድሎችን መለየት እና ስትራቴጂካዊ አጋርነቶችን ማሰስ።",
+      sf_outcome: "ውጤት — ለቦርድ እና ለባለአክሲዮኖች በመረጃ የተደገፉ ውሳኔዎችን የሚያስችሉ የቢዝነስ ጥናቶች።",
+      rep_eyebrow: "የባለአክሲዮኖች መረጃ", rep_title: "የባለአክሲዮኖች ሪፖርት",
+      rep_intro: "ስለ ስራዎች፣ የፋይናንስ ውጤቶች እና ውሳኔዎች ወጥ የሆነ ወቅታዊ ሪፖርት ያዘጋጁ። ለግምገማ እና ለማጋራት የተጠናቀቀውን ሪፖርት ያውርዱ።",
+      lbl_period: "የሪፖርት ጊዜ", lbl_date: "የሪፖርት ቀን", lbl_rev: "ገቢ (ብር)", lbl_exp: "ወጪ (ብር)", lbl_pl: "ትርፍ ወይም ኪሳራ (ብር)", lbl_cash: "የመዝጊያ ጥሬ ገንዘብ (ብር)",
+      lbl_cattle: "የከብት ውጤቶች፡ እንስሳት፣ ሽያጭ እና ወጪ", lbl_study: "የሪል እስቴት፣ የወተት እና አግሮ-ፕሮሰሲንግ ጥናት ሂደት", lbl_dec: "ዋና ውሳኔዎች እና ማጽደቆች", lbl_risks: "ስጋቶች እና ችግሮች", lbl_next: "ቀጣይ እርምጃዎች፣ ኃላፊነቶች እና ቀነ-ገደቦች",
+      btn_prepare: "ሪፖርት አዘጋጅ", rep_note: "ግቤቶች ገጹን እስኪያድሱ ወይም እስኪዘጉ ድረስ እዚህ ይቆያሉ። ምንም ነገር በራስ-ሰር አይላክም ወይም አይቀመጥም። ሚስጥራዊ መረጃዎችን ከህዝባዊ ሪፖርቶች ያስወግዱ።",
+      rep_preview_title: "የሪፖርት ቅድመ-እይታ", btn_download: "ሪፖርት አውርድ",
+      inq_eyebrow: "የባለድርሻ አካላት እና አጋርነት ጥያቄዎች", inq_title: "ከኢንተር-ፒዮንስ ጋር ይገናኙ",
+      inq_intro: "ከባለአክሲዮኖች፣ ከመሬት ባለቤቶች፣ ከአቅራቢዎች እና ከኢንቨስተሮች የሚመጡ የአጋርነት እና የኢንቨስትመንት ጥያቄዎችን እንቀበላለን።",
+      ceo_office: "የዋና ስራ አስፈጻሚ ቢሮ", lbl_email_contact: "ኢሜይል፡", lbl_phone_contact: "ስልክ፡", lbl_office_contact: "ቢሮ፡",
+      office_addr: "አድዋ አደባባይ፣ አዲስ አበባ፣ ኢትዮጵያ",
+      lbl_name: "ስም", lbl_phone: "ስልክ", lbl_org: "ድርጅት", lbl_msg: "ጥያቄ", btn_draft: "የኢሜይል ረቂቅ ክፈት",
+      inq_note: "መልዕክቱን በኢሜይል መተግበሪያዎ ውስጥ ይገምግሙ እና ይላኩ።",
+      foot_name: "ኢንተር-ፒዮንስ ትሬዲንግ አክሲዮን ማህበር", foot_tagline: "እምነትን እንገነባለን። ዘላቂ እሴትን እንፈጥራለን።",
+      foot_note: "ይህ ድህረ ገጽ ለህዝብ ከመለቀቁ በፊት ለቦርድ ውይይት እና ማጽደቂያ የተዘጋጀ ነው።"
+    }
+  };
+
+  function setLang(lang) {
+    document.documentElement.lang = lang;
+    document.getElementById('btnEn').classList.toggle('active', lang === 'en');
+    document.getElementById('btnAm').classList.toggle('active', lang === 'am');
+    document.querySelectorAll('[data-i18n]').forEach(el => {
+      const key = el.getAttribute('data-i18n');
+      if (i18n[lang][key]) el.textContent = i18n[lang][key];
+    });
+    localStorage.setItem('interpions_lang', lang);
+  }
+
+  function prepareReport() {
+    const text = [
+      "INTER-PIONS TRADING SHARE COMPANY — SHAREHOLDER REPORT",
+      "=======================================================",
+      "Reporting period: " + (document.getElementById('repPeriod').value || "-"),
+      "Report date:      " + (document.getElementById('repDate').value || "-"),
+      "Revenue (ETB):    " + (document.getElementById('repRev').value || "-"),
+      "Expenses (ETB):   " + (document.getElementById('repExp').value || "-"),
+      "Profit/Loss (ETB):" + (document.getElementById('repPl').value || "-"),
+      "Closing cash(ETB):" + (document.getElementById('repCash').value || "-"),
+      "",
+      "Cattle results (animals, sales and costs):",
+      document.getElementById('repCattle').value || "-",
+      "",
+      "Real estate, dairy and agro-processing study progress:",
+      document.getElementById('repStudy').value || "-",
+      "",
+      "Key decisions and approvals:",
+      document.getElementById('repDec').value || "-",
+      "",
+      "Risks and issues:",
+      document.getElementById('repRisks').value || "-",
+      "",
+      "Next actions, responsible roles and deadlines:",
+      document.getElementById('repNext').value || "-"
+    ].join("\n");
+    document.getElementById('reportPreview').textContent = text;
+  }
+
+  function downloadReport() {
+    const content = document.getElementById('reportPreview').textContent.trim();
+    if (!content) { prepareReport(); }
+    const blob = new Blob([document.getElementById('reportPreview').textContent], { type: 'text/plain;charset=utf-8' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = 'Inter-Pions-Shareholder-Report.txt';
+    a.click();
+    URL.revokeObjectURL(a.href);
+  }
+
+  function openEmailDraft(e) {
+    e.preventDefault();
+    const name = document.getElementById('inqName').value;
+    const phone = document.getElementById('inqPhone').value;
+    const org = document.getElementById('inqOrg').value;
+    const msg = document.getElementById('inqMsg').value;
+    const subject = encodeURIComponent("Inter-Pions Inquiry from " + name);
+    const body = encodeURIComponent(`Name: ${name}\nPhone: ${phone}\nOrganization: ${org}\n\nInquiry:\n${msg}`);
+    window.location.href = `mailto:info@inter-pions.com?subject=${subject}&body=${body}`;
+  }
+
+  const saved = localStorage.getItem('interpions_lang');
+  if (saved === 'am') setLang('am');
+</script>
+</body>
+</html>
