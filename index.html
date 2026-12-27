@@ -284,6 +284,13 @@ footer strong{color:#e3b655;}
 @media (max-width:480px){
   .pillars{grid-template-columns:1fr;}
 }
+/* Responsive navigation */
+nav a:focus-visible, .navtoggle:focus-visible { outline: 2px solid var(--gold-light); outline-offset: 4px; }
+@media (max-width:860px) {
+  .topbar { flex-wrap: wrap; }
+  #site-nav.open { display: flex; flex-direction: column; gap: 0; width: 100%; padding-top: 12px; }
+  #site-nav a { display: block; padding: 12px 0; }
+}
 </style>
 </head>
 <body>
@@ -294,17 +301,17 @@ footer strong{color:#e3b655;}
       <div class="mark">IP</div>
       <div class="name">INTER-PIONS</div>
     </div>
-    <nav>
+    <nav id="site-nav" aria-label="Main navigation">
       <a href="#who">Who We Are</a>
       <a href="#governance">Governance</a>
       <a href="#focus">Strategic Focus</a>
       <a href="#contact">Inquiries</a>
     </nav>
-    <button class="navtoggle" onclick="document.getElementById('mobilenav').classList.toggle('open')">Menu</button>
+    <button class="navtoggle" type="button" aria-controls="site-nav" aria-expanded="false">Menu</button>
   </div>
-  <div id="mobilenav" class="mobilenav" onclick="this.classList.remove('open')"><style>#mobilenav{display:none}#mobilenav.open{display:flex;flex-wrap:wrap;gap:16px;padding:12px 24px;position:relative;z-index:2}#mobilenav a{color:#fff;text-decoration:underline}</style><a href="#who">Who We Are</a><a href="#governance">Governance</a><a href="#focus">Strategic Focus</a><a href="#contact">Inquiries</a></div>
   <div class="hero">
     <div class="motto">Building Trust. Creating Lasting Value.</div>
+    <p style="margin:10px 0;color:#e3b655;font:600 13px Arial,sans-serif;">BOARD REVIEW DRAFT · Content subject to approval</p>
     <h1>Inter-Pions Share Company</h1>
     <div class="tagline">
       <span>Grounded in trust</span>
@@ -312,7 +319,7 @@ footer strong{color:#e3b655;}
       <span>Driven by opportunity</span>
       <span>Measured by results</span>
     </div>
-    <p class="sub">A professionally governed Ethiopian business institution, built on collective shareholder expertise, disciplined capital allocation and transparent governance.</p>
+    <p class="sub">An Ethiopian business institution seeking to build lasting shareholder value through collective expertise, disciplined capital allocation and transparent governance.</p>
   </div>
 </header>
 
@@ -321,7 +328,7 @@ footer strong{color:#e3b655;}
   <div class="wrap">
     <div class="section-tag">Who We Are</div>
     <h2 class="section-title">Institutional Foundations</h2>
-    <p class="section-intro">Four foundations from our first year of operation — each a base for the institution we are building.</p>
+    <p class="section-intro">Four principles guide the institution we are building. Company registration details, founding date and official branding are awaiting verification for this review.</p>
     <div class="pillars">
       <div class="pillar">
         <div class="num">01 · TRUST</div>
@@ -336,7 +343,7 @@ footer strong{color:#e3b655;}
       <div class="pillar">
         <div class="num">03 · EXPERIENCE</div>
         <h3>Experience</h3>
-        <p>A real business, launched and operating.</p>
+        <p>Build practical experience through documented operations and learning.</p>
       </div>
       <div class="pillar">
         <div class="num">04 · INSTITUTION</div>
@@ -351,31 +358,31 @@ footer strong{color:#e3b655;}
 <section id="governance" class="alt-bg">
   <div class="wrap">
     <div class="section-tag">Governance &amp; Discipline</div>
-    <h2 class="section-title">How We Protect Shareholder Value</h2>
-    <p class="section-intro">Ownership, oversight and execution stay separate. Every opportunity passes a disciplined evaluation before any capital decision.</p>
+    <h2 class="section-title">Proposed Framework for Shareholder Value</h2>
+    <p class="section-intro">The proposed framework separates ownership, oversight and execution. It uses a structured evaluation before a capital decision, subject to the company’s approved governance documents.</p>
     <div class="gov-grid">
       <div class="gov-cards">
         <div class="gov-card">
           <div class="ico">R</div>
-          <div><h4>Transparent Reporting</h4><p>Regular financial reporting gives shareholders and the Board clear visibility.</p></div>
+          <div><h4>Transparent Reporting</h4><p>Regular financial reporting is intended to give shareholders and the Board clear visibility.</p></div>
         </div>
         <div class="gov-card">
           <div class="ico">C</div>
-          <div><h4>Compliance &amp; Controls</h4><p>Traceable transactions and disciplined tax/VAT treatment protect company value.</p></div>
+          <div><h4>Compliance &amp; Controls</h4><p>Traceable transactions and appropriate tax and VAT treatment are proposed controls.</p></div>
         </div>
         <div class="gov-card">
           <div class="ico">S</div>
-          <div><h4>Clear Separation of Roles</h4><p>Shareholders own; the Board governs; CEO and management execute.</p></div>
+          <div><h4>Clear Separation of Roles</h4><p>Shareholders own, the Board oversees and management executes, within their approved mandates.</p></div>
         </div>
         <div class="gov-card">
           <div class="ico">A</div>
-          <div><h4>Audit &amp; Accountability</h4><p>Independent audit review and Board oversight of performance.</p></div>
+          <div><h4>Audit &amp; Accountability</h4><p>Independent audit review and Board oversight are proposed accountability measures.</p></div>
         </div>
       </div>
 
       <div class="matrix-box">
         <h3>The 7-Test Opportunity Evaluation Matrix</h3>
-        <div class="matrix-sub">Applied before any opportunity is recommended for action.</div>
+        <div class="matrix-sub">Proposed criteria for reviewing opportunities before recommending action.</div>
         <ul class="matrix-list">
           <li><span class="mn">1</span><span><strong>Strategic Fit</strong> — matches our direction and shareholder expertise.</span></li>
           <li><span class="mn">2</span><span><strong>Market Evidence</strong> — a real customer need and willingness to pay.</span></li>
@@ -398,35 +405,35 @@ footer strong{color:#e3b655;}
   <div class="wrap">
     <div class="section-tag">Strategic Focus Areas</div>
     <h2 class="section-title">Where Our Attention Is Directed</h2>
-    <p class="section-intro">Research authorization is not investment approval. The Board has set clear boundaries for each area.</p>
+    <p class="section-intro">Research authorization is not investment approval. The proposed scope below requires confirmation against approved Board decisions.</p>
     <div class="focus-grid">
       <div class="focus-col research">
-        <h3><span class="badge-dot"></span>Formal Research Priorities</h3>
+        <h3><span class="badge-dot"></span>Proposed Feasibility Priorities</h3>
         <div class="focus-card">
-          <span class="status-pill">Detailed Feasibility Research</span>
+          <span class="status-pill">Proposed Feasibility Research</span>
           <h4>Real Estate Development</h4>
           <p>Market demand, suitable sites, land status, project costs, financing and risk.</p>
         </div>
         <div class="focus-card">
-          <span class="status-pill">Detailed Feasibility Research</span>
+          <span class="status-pill">Proposed Feasibility Research</span>
           <h4>Dairy Farming &amp; Value Chain</h4>
           <p>Production potential, market demand, distribution and investment economics.</p>
-          <div class="focus-note">Excludes milk-processing factory investment at this stage; a further step needs its own study and Board approval.</div>
+          <div class="focus-note">Milk-processing factory investment is outside the proposed scope. Any further study or investment requires separate approval.</div>
         </div>
       </div>
       <div class="focus-col explore">
         <h3><span class="badge-dot"></span>Strategic Exploration Areas</h3>
         <div class="focus-card">
-          <span class="status-pill">Monitoring Only</span>
+          <span class="status-pill">Proposed Monitoring Only</span>
           <h4>Energy</h4>
           <p>Market screening and opportunity identification only.</p>
         </div>
         <div class="focus-card">
-          <span class="status-pill">Monitoring Only</span>
+          <span class="status-pill">Proposed Monitoring Only</span>
           <h4>Technology</h4>
           <p>Internal digitalization first; external opportunities tracked for later.</p>
         </div>
-        <div class="focus-note">No feasibility budget or investment commitment; moving beyond monitoring needs Board approval.</div>
+        <div class="focus-note">No feasibility budget or investment commitment is proposed here. Any next step requires the appropriate approval.</div>
       </div>
     </div>
   </div>
@@ -440,10 +447,11 @@ footer strong{color:#e3b655;}
     <p class="section-intro">Structured inquiries welcome from shareholders, landowners, processors and strategic partners.</p>
     <div class="contact-wrap">
       <div class="contact-info">
-        <h3>Office</h3>
+        <h3>Contact Details</h3>
+        <p class="form-note">Board review: please confirm these contact details before using them for external inquiries.</p>
         <div class="info-row">
           <div class="ico">@</div>
-          <div><strong>Email</strong><span>info@inter-pions.com</span></div>
+          <div><strong>Email</strong><a href="mailto:info@inter-pions.com">info@inter-pions.com</a></div>
         </div>
         <div class="info-row">
           <div class="ico">T</div>
@@ -500,9 +508,9 @@ footer strong{color:#e3b655;}
             <textarea id="message" name="message" required placeholder="Briefly describe your interest or inquiry..."></textarea>
           </div>
         </div>
-        <button type="submit" class="submit-btn" id="submitBtn">Submit Inquiry</button>
-        <div class="form-note">This form is for information purposes. Inter-Pions will review and respond through its standard stakeholder-engagement process.</div>
-        <div class="confirm-msg" id="confirmMsg">Thank you — your inquiry has been recorded. Our team will follow up through your provided contact details.</div>
+        <button type="submit" class="submit-btn" id="submitBtn">Open Email Draft</button>
+        <div class="form-note">This opens a draft in your email application addressed to info@inter-pions.com. Verify the address and send the email yourself. No information is submitted by this website.</div>
+        <div class="confirm-msg" id="confirmMsg">Your email application was requested. Please review and send the draft there. If no application opened, email info@inter-pions.com directly.</div>
       </form>
     </div>
   </div>
@@ -515,21 +523,43 @@ footer strong{color:#e3b655;}
 </footer>
 
 <script>
+(function () {
+  var toggle = document.querySelector('.navtoggle');
+  var nav = document.getElementById('site-nav');
+  function closeMenu() {
+    nav.classList.remove('open');
+    toggle.setAttribute('aria-expanded', 'false');
+  }
+  toggle.addEventListener('click', function () {
+    var isOpen = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', String(isOpen));
+  });
+  nav.addEventListener('click', function (event) {
+    if (event.target.closest('a')) closeMenu();
+  });
+  document.addEventListener('keydown', function (event) {
+    if (event.key === 'Escape' && nav.classList.contains('open')) {
+      closeMenu();
+      toggle.focus();
+    }
+  });
+  window.addEventListener('resize', function () {
+    if (window.innerWidth > 860) closeMenu();
+  });
+})();
 function handleSubmit(e){
   e.preventDefault();
-  var btn = document.getElementById('submitBtn');
-  var msg = document.getElementById('confirmMsg');
-  btn.disabled = true;
-  btn.textContent = 'Submitting...';
-  setTimeout(function(){
-    msg.style.display = 'block';
-    btn.textContent = 'Submit Inquiry';
-    btn.disabled = false;
-    document.getElementById('inquiryForm').reset();
-  }, 500);
+  var f=e.currentTarget;
+  if(!f.reportValidity()) return false;
+  var body=['Name: '+f.elements.name.value,'Organization: '+f.elements.org.value,
+    'Email: '+f.elements.email.value,'Phone: '+f.elements.phone.value,
+    'Inquiry type: '+f.elements.category.value,'','Message:',f.elements.message.value].join('\n');
+  var link='mailto:info@inter-pions.com?subject='+encodeURIComponent('Inter-Pions stakeholder inquiry')+'&body='+encodeURIComponent(body);
+  document.getElementById('confirmMsg').style.display='block';
+  window.location.href=link;
   return false;
 }
 </script>
-<script>(function(){var m=document.getElementById('mobilenav'),b=document.querySelector('.navtoggle');if(!m||!b)return;m.innerHTML='<a href="#who">Who We Are</a><a href="#governance">Governance</a><a href="#focus">Strategic Focus</a><a href="#contact">Inquiries</a>';Object.assign(m.style,{display:'none',flexWrap:'wrap',gap:'16px',padding:'12px 24px',position:'relative',zIndex:'2'});m.querySelectorAll('a').forEach(function(a){a.style.color='#fff';a.style.textDecoration='underline';});b.setAttribute('aria-controls','mobilenav');b.setAttribute('aria-expanded','false');function close(){m.classList.remove('open');m.style.display='none';b.setAttribute('aria-expanded','false');}b.addEventListener('click',function(){var open=m.classList.contains('open');m.style.display=open?'flex':'none';b.setAttribute('aria-expanded',String(open));});m.addEventListener('click',function(e){if(e.target.closest('a'))close();});window.addEventListener('resize',function(){if(innerWidth>860)close();});})();</script>
+
 </body>
 </html>
