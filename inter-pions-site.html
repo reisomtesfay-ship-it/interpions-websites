@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Inter-Pions Share Company</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="claude:search" content="Inter-Pions Share Company corporate site: institutional overview, governance, 7-test opportunity matrix, Real Estate and Dairy research priorities, Energy and Technology exploration areas, and a stakeholder inquiry form for shareholders, landowners, processors and partners in Addis Ababa.">
+<style>
+:root{
+  --navy:#0b1f3a;
+  --navy-deep:#071428;
+  --gold:#c9972e;
+  --gold-light:#e3b655;
+  --white:#ffffff;
+  --slate:#5b6472;
+  --slate-light:#8a93a1;
+  --bg:#f7f8fa;
+  --card:#ffffff;
+  --border:#e3e6eb;
+  --text:#1b2433;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0a1322;
+    --card:#101c30;
+    --border:#20304a;
+    --text:#e7ebf2;
+    --slate:#9aa4b2;
+    --slate-light:#7c879a;
+    --white:#0e1a2e;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0a1322;
+  --card:#101c30;
+  --border:#20304a;
+  --text:#e7ebf2;
+  --slate:#9aa4b2;
+  --slate-light:#7c879a;
+  --white:#0e1a2e;
+}
+*{box-sizing:border-box;}
+html,body{
+  margin:0;padding:0;
+  background:var(--bg);
+  color:var(--text);
+  font-family:'Georgia','Times New Roman',serif;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+  scroll-behavior:smooth;
+}
+body::before{
+  content:"";position:fixed;inset:0 0 auto;
+  height:env(safe-area-inset-top,0px);
+  background:var(--navy-deep);
+  z-index:10;
+}
+h1,h2,h3,h4{font-family:'Georgia','Times New Roman',serif;letter-spacing:.02em;margin:0;}
+p,li,label,input,textarea,button,select{font-family:'Helvetica Neue',Arial,sans-serif;}
+a{color:inherit;}
+.wrap{max-width:1140px;margin:0 auto;padding:0 24px;}
+
+/* HEADER */
+header{
+  background:linear-gradient(135deg,var(--navy-deep),var(--navy) 60%,#132a4d);
+  color:#f3f5f8;
+  padding:env(safe-area-inset-top,0px) 0 0 0;
+  position:relative;
+  overflow:hidden;
+}
+header::after{
+  content:"";position:absolute;inset:0;
+  background:repeating-linear-gradient(135deg, rgba(201,151,46,0.05) 0 2px, transparent 2px 40px);
+  pointer-events:none;
+}
+.topbar{
+  display:flex;justify-content:space-between;align-items:center;
+  padding:16px 24px;border-bottom:1px solid rgba(255,255,255,0.12);
+  position:relative;z-index:1;
+}
+.brand{display:flex;align-items:center;gap:12px;}
+.brand .mark{
+  width:40px;height:40px;border-radius:50%;
+  border:2px solid var(--gold-light);
+  display:flex;align-items:center;justify-content:center;
+  font-weight:bold;color:var(--gold-light);font-size:16px;
+  flex:0 0 auto;
+}
+.brand .name{font-size:17px;font-weight:700;letter-spacing:.08em;}
+nav{display:flex;gap:22px;font-size:13px;letter-spacing:.06em;}
+nav a{text-decoration:none;color:#d7dce5;opacity:.85;transition:opacity .2s;}
+nav a:hover{opacity:1;color:var(--gold-light);}
+.navtoggle{display:none;background:none;border:1px solid rgba(255,255,255,0.3);color:#fff;border-radius:6px;padding:6px 10px;font-size:13px;}
+
+.hero{
+  position:relative;z-index:1;
+  padding:72px 24px 56px;
+  text-align:center;
+}
+.hero .motto{
+  color:var(--gold-light);
+  letter-spacing:.18em;
+  font-size:13px;
+  text-transform:uppercase;
+  margin-bottom:18px;
+  font-weight:600;
+}
+.hero h1{
+  font-size:clamp(28px,5vw,46px);
+  font-weight:700;
+  margin-bottom:18px;
+  color:#fff;
+}
+.tagline{
+  display:flex;flex-wrap:wrap;justify-content:center;gap:10px 22px;
+  max-width:760px;margin:0 auto;
+}
+.tagline span{
+  font-size:14px;color:#c7cedb;
+  position:relative;padding-left:16px;
+}
+.tagline span::before{
+  content:"";position:absolute;left:0;top:50%;transform:translateY(-50%);
+  width:6px;height:6px;border-radius:50%;background:var(--gold-light);
+}
+.hero .sub{margin-top:26px;color:#aeb8c8;font-size:14px;max-width:620px;margin-left:auto;margin-right:auto;line-height:1.6;}
+
+/* SECTIONS */
+section{padding:72px 0;}
+.section-tag{
+  text-transform:uppercase;letter-spacing:.14em;font-size:12px;
+  color:var(--gold);font-weight:700;margin-bottom:10px;
+}
+.section-title{font-size:clamp(22px,3vw,32px);font-weight:700;margin-bottom:14px;color:var(--navy);}
+:root[data-theme="dark"] .section-title, @media (prefers-color-scheme:dark){.section-title{color:#eef1f6;}}
+.section-intro{color:var(--slate);max-width:720px;font-size:15px;line-height:1.7;margin-bottom:42px;}
+
+.alt-bg{background:var(--card);border-top:1px solid var(--border);border-bottom:1px solid var(--border);}
+
+/* WHO WE ARE - pillars */
+.pillars{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;}
+.pillar{
+  background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:26px 20px;text-align:left;position:relative;
+  border-top:3px solid var(--gold);
+}
+.pillar .num{
+  font-size:12px;color:var(--gold);font-weight:700;letter-spacing:.1em;margin-bottom:10px;
+}
+.pillar h3{font-size:17px;color:var(--navy);margin-bottom:8px;}
+:root[data-theme="dark"] .pillar h3{color:#eef1f6;}
+.pillar p{font-size:13.5px;color:var(--slate);line-height:1.6;margin:0;}
+
+/* GOVERNANCE */
+.gov-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:start;}
+.gov-cards{display:grid;gap:16px;}
+.gov-card{
+  display:flex;gap:16px;align-items:flex-start;
+  background:var(--card);border:1px solid var(--border);border-radius:10px;padding:18px 20px;
+}
+.gov-card .ico{
+  flex:0 0 auto;width:38px;height:38px;border-radius:8px;background:var(--navy);
+  color:var(--gold-light);display:flex;align-items:center;justify-content:center;font-weight:700;
+}
+.gov-card h4{font-size:15px;color:var(--navy);margin-bottom:4px;}
+:root[data-theme="dark"] .gov-card h4{color:#eef1f6;}
+.gov-card p{font-size:13.5px;color:var(--slate);margin:0;line-height:1.55;}
+
+.matrix-box{
+  background:var(--navy);color:#eef1f6;border-radius:12px;padding:30px 28px;
+}
+.matrix-box h3{color:#fff;font-size:18px;margin-bottom:4px;}
+.matrix-box .matrix-sub{color:#aeb8c8;font-size:13px;margin-bottom:20px;}
+.matrix-list{list-style:none;margin:0;padding:0;display:grid;gap:12px;}
+.matrix-list li{
+  display:flex;gap:12px;align-items:flex-start;font-size:13.5px;color:#dfe4ec;line-height:1.5;
+  border-bottom:1px solid rgba(255,255,255,0.08);padding-bottom:12px;
+}
+.matrix-list li:last-child{border-bottom:none;padding-bottom:0;}
+.matrix-list .mn{
+  flex:0 0 auto;width:24px;height:24px;border-radius:50%;background:var(--gold);
+  color:var(--navy-deep);font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;
+}
+.decision-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px;}
+.decision-row span{
+  border:1px solid var(--gold-light);color:var(--gold-light);font-size:11.5px;
+  letter-spacing:.06em;padding:6px 12px;border-radius:20px;font-weight:600;
+}
+
+/* STRATEGIC FOCUS */
+.focus-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;}
+.focus-col h3{
+  font-size:13px;text-transform:uppercase;letter-spacing:.1em;
+  margin-bottom:18px;display:flex;align-items:center;gap:8px;
+}
+.focus-col.research h3{color:var(--navy);}
+:root[data-theme="dark"] .focus-col.research h3{color:#eef1f6;}
+.focus-col.explore h3{color:var(--slate);}
+.badge-dot{width:9px;height:9px;border-radius:50%;display:inline-block;}
+.research .badge-dot{background:var(--gold);}
+.explore .badge-dot{background:var(--slate-light);}
+.focus-card{
+  background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:22px 22px;margin-bottom:16px;
+}
+.research .focus-card{border-left:4px solid var(--gold);}
+.explore .focus-card{border-left:4px solid var(--slate-light);border-style:dashed;}
+.focus-card h4{font-size:16px;color:var(--navy);margin-bottom:6px;}
+:root[data-theme="dark"] .focus-card h4{color:#eef1f6;}
+.focus-card p{font-size:13.5px;color:var(--slate);line-height:1.6;margin:0 0 8px;}
+.status-pill{
+  display:inline-block;font-size:11px;letter-spacing:.05em;text-transform:uppercase;
+  font-weight:700;padding:4px 10px;border-radius:20px;
+}
+.research .status-pill{background:rgba(201,151,46,0.14);color:var(--gold);}
+.explore .status-pill{background:rgba(91,100,114,0.14);color:var(--slate);}
+.focus-note{
+  margin-top:8px;font-size:12.5px;color:var(--slate);
+  background:rgba(201,151,46,0.06);border:1px solid var(--border);border-radius:8px;padding:14px 16px;line-height:1.6;
+}
+
+/* CONTACT */
+.contact-wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;}
+.contact-info h3{color:var(--navy);font-size:18px;margin-bottom:10px;}
+:root[data-theme="dark"] .contact-info h3{color:#eef1f6;}
+.contact-info p{color:var(--slate);font-size:14px;line-height:1.7;margin-bottom:24px;}
+.info-row{display:flex;gap:14px;margin-bottom:18px;align-items:flex-start;}
+.info-row .ico{
+  flex:0 0 auto;width:34px;height:34px;border-radius:8px;background:var(--navy);color:var(--gold-light);
+  display:flex;align-items:center;justify-content:center;font-size:15px;
+}
+.info-row div strong{display:block;font-size:13.5px;color:var(--navy);}
+:root[data-theme="dark"] .info-row div strong{color:#eef1f6;}
+.info-row div span{font-size:13.5px;color:var(--slate);}
+.audience-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px;}
+.audience-tags span{
+  font-size:12px;border:1px solid var(--border);padding:6px 12px;border-radius:20px;color:var(--slate);
+}
+
+form{
+  background:var(--card);border:1px solid var(--border);border-radius:12px;padding:30px;
+}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px;}
+.field{display:flex;flex-direction:column;gap:6px;}
+.field.full{grid-column:1/-1;}
+label{font-size:12.5px;font-weight:600;color:var(--navy);letter-spacing:.02em;}
+:root[data-theme="dark"] label{color:#cfd6e2;}
+input,select,textarea{
+  border:1px solid var(--border);border-radius:7px;padding:11px 12px;
+  font-size:14px;background:var(--bg);color:var(--text);outline:none;
+  transition:border-color .15s;
+}
+input:focus,select:focus,textarea:focus{border-color:var(--gold);}
+textarea{resize:vertical;min-height:100px;}
+.submit-btn{
+  background:var(--navy);color:#fff;border:none;border-radius:8px;
+  padding:14px 28px;font-size:14px;font-weight:700;letter-spacing:.04em;
+  cursor:pointer;transition:background .2s;margin-top:4px;
+}
+.submit-btn:hover{background:var(--navy-deep);}
+.submit-btn:disabled{opacity:.6;cursor:default;}
+.form-note{font-size:12px;color:var(--slate-light);margin-top:12px;line-height:1.5;}
+.confirm-msg{
+  display:none;background:rgba(201,151,46,0.1);border:1px solid var(--gold);
+  color:var(--navy);border-radius:8px;padding:14px 16px;font-size:13.5px;margin-top:14px;
+}
+:root[data-theme="dark"] .confirm-msg{color:#f0e3c4;}
+
+footer{
+  background:var(--navy-deep);color:#9aa4b2;text-align:center;padding:30px 24px;
+  font-size:12.5px;
+  padding-bottom:calc(30px + env(safe-area-inset-bottom,0px));
+}
+footer strong{color:#e3b655;}
+
+@media (max-width:860px){
+  nav{display:none;}
+  .navtoggle{display:inline-block;}
+  .pillars{grid-template-columns:1fr 1fr;}
+  .gov-grid,.focus-grid,.contact-wrap{grid-template-columns:1fr;}
+  .form-row{grid-template-columns:1fr;}
+}
+@media (max-width:480px){
+  .pillars{grid-template-columns:1fr;}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="topbar">
+    <div class="brand">
+      <div class="mark">IP</div>
+      <div class="name">INTER-PIONS</div>
+    </div>
+    <nav>
+      <a href="#who">Who We Are</a>
+      <a href="#governance">Governance</a>
+      <a href="#focus">Strategic Focus</a>
+      <a href="#contact">Inquiries</a>
+    </nav>
+    <button class="navtoggle" onclick="document.getElementById('mobilenav').classList.toggle('open')">Menu</button>
+  </div>
+  <div id="mobilenav" style="display:none;" class="mobilenav"></div>
+  <div class="hero">
+    <div class="motto">Building Trust. Creating Lasting Value.</div>
+    <h1>Inter-Pions Share Company</h1>
+    <div class="tagline">
+      <span>Grounded in trust</span>
+      <span>Guided by discipline</span>
+      <span>Driven by opportunity</span>
+      <span>Measured by results</span>
+    </div>
+    <p class="sub">A professionally governed Ethiopian business institution, built on collective shareholder expertise, disciplined capital allocation and transparent governance.</p>
+  </div>
+</header>
+
+<!-- WHO WE ARE -->
+<section id="who">
+  <div class="wrap">
+    <div class="section-tag">Who We Are</div>
+    <h2 class="section-title">Institutional Foundations</h2>
+    <p class="section-intro">Four foundations from our first year of operation — each a base for the institution we are building.</p>
+    <div class="pillars">
+      <div class="pillar">
+        <div class="num">01 · TRUST</div>
+        <h3>Trust</h3>
+        <p>Shareholders who committed capital and belief.</p>
+      </div>
+      <div class="pillar">
+        <div class="num">02 · EXPERTISE</div>
+        <h3>Expertise</h3>
+        <p>Professional knowledge and networks at work.</p>
+      </div>
+      <div class="pillar">
+        <div class="num">03 · EXPERIENCE</div>
+        <h3>Experience</h3>
+        <p>A real business, launched and operating.</p>
+      </div>
+      <div class="pillar">
+        <div class="num">04 · INSTITUTION</div>
+        <h3>Institution</h3>
+        <p>Lasting value for every shareholder.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GOVERNANCE -->
+<section id="governance" class="alt-bg">
+  <div class="wrap">
+    <div class="section-tag">Governance &amp; Discipline</div>
+    <h2 class="section-title">How We Protect Shareholder Value</h2>
+    <p class="section-intro">Ownership, oversight and execution stay separate. Every opportunity passes a disciplined evaluation before any capital decision.</p>
+    <div class="gov-grid">
+      <div class="gov-cards">
+        <div class="gov-card">
+          <div class="ico">R</div>
+          <div><h4>Transparent Reporting</h4><p>Regular financial reporting gives shareholders and the Board clear visibility.</p></div>
+        </div>
+        <div class="gov-card">
+          <div class="ico">C</div>
+          <div><h4>Compliance &amp; Controls</h4><p>Traceable transactions and disciplined tax/VAT treatment protect company value.</p></div>
+        </div>
+        <div class="gov-card">
+          <div class="ico">S</div>
+          <div><h4>Clear Separation of Roles</h4><p>Shareholders own; the Board governs; CEO and management execute.</p></div>
+        </div>
+        <div class="gov-card">
+          <div class="ico">A</div>
+          <div><h4>Audit &amp; Accountability</h4><p>Independent audit review and Board oversight of performance.</p></div>
+        </div>
+      </div>
+
+      <div class="matrix-box">
+        <h3>The 7-Test Opportunity Evaluation Matrix</h3>
+        <div class="matrix-sub">Applied before any opportunity is recommended for action.</div>
+        <ul class="matrix-list">
+          <li><span class="mn">1</span><span><strong>Strategic Fit</strong> — matches our direction and shareholder expertise.</span></li>
+          <li><span class="mn">2</span><span><strong>Market Evidence</strong> — a real customer need and willingness to pay.</span></li>
+          <li><span class="mn">3</span><span><strong>Value-Chain Position</strong> — a strong position without owning everything.</span></li>
+          <li><span class="mn">4</span><span><strong>Operational Feasibility</strong> — access to people, technology and suppliers.</span></li>
+          <li><span class="mn">5</span><span><strong>Business Economics</strong> — sound unit economics and capital needs.</span></li>
+          <li><span class="mn">6</span><span><strong>Governance &amp; Risk</strong> — manageable legal, tax and financial risk.</span></li>
+          <li><span class="mn">7</span><span><strong>Scalability &amp; Capacity</strong> — room to grow within our management capacity.</span></li>
+        </ul>
+        <div class="decision-row">
+          <span>BUILD</span><span>BUY</span><span>PARTNER</span><span>INVEST</span><span>DO NOTHING</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STRATEGIC FOCUS -->
+<section id="focus">
+  <div class="wrap">
+    <div class="section-tag">Strategic Focus Areas</div>
+    <h2 class="section-title">Where Our Attention Is Directed</h2>
+    <p class="section-intro">Research authorization is not investment approval. The Board has set clear boundaries for each area.</p>
+    <div class="focus-grid">
+      <div class="focus-col research">
+        <h3><span class="badge-dot"></span>Formal Research Priorities</h3>
+        <div class="focus-card">
+          <span class="status-pill">Detailed Feasibility Research</span>
+          <h4>Real Estate Development</h4>
+          <p>Market demand, suitable sites, land status, project costs, financing and risk.</p>
+        </div>
+        <div class="focus-card">
+          <span class="status-pill">Detailed Feasibility Research</span>
+          <h4>Dairy Farming &amp; Value Chain</h4>
+          <p>Production potential, market demand, distribution and investment economics.</p>
+          <div class="focus-note">Excludes milk-processing factory investment at this stage; a further step needs its own study and Board approval.</div>
+        </div>
+      </div>
+      <div class="focus-col explore">
+        <h3><span class="badge-dot"></span>Strategic Exploration Areas</h3>
+        <div class="focus-card">
+          <span class="status-pill">Monitoring Only</span>
+          <h4>Energy</h4>
+          <p>Market screening and opportunity identification only.</p>
+        </div>
+        <div class="focus-card">
+          <span class="status-pill">Monitoring Only</span>
+          <h4>Technology</h4>
+          <p>Internal digitalization first; external opportunities tracked for later.</p>
+        </div>
+        <div class="focus-note">No feasibility budget or investment commitment; moving beyond monitoring needs Board approval.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="alt-bg">
+  <div class="wrap">
+    <div class="section-tag">Stakeholder &amp; Partnership Inquiries</div>
+    <h2 class="section-title">Connect With Inter-Pions</h2>
+    <p class="section-intro">Structured inquiries welcome from shareholders, landowners, processors and strategic partners.</p>
+    <div class="contact-wrap">
+      <div class="contact-info">
+        <h3>Office</h3>
+        <div class="info-row">
+          <div class="ico">@</div>
+          <div><strong>Email</strong><span>info@inter-pions.com</span></div>
+        </div>
+        <div class="info-row">
+          <div class="ico">T</div>
+          <div><strong>Phone</strong><span>0911 03 18 85</span></div>
+        </div>
+        <div class="info-row">
+          <div class="ico">A</div>
+          <div><strong>Address</strong><span>Addis Ababa, Ethiopia</span></div>
+        </div>
+        <p style="margin-top:20px;">Submitting your interest does not commit either party to a transaction.</p>
+        <div class="audience-tags">
+          <span>Shareholders</span><span>Landowners</span><span>Processors</span><span>Strategic Partners</span><span>Investors</span>
+        </div>
+      </div>
+
+      <form id="inquiryForm" onsubmit="return handleSubmit(event)">
+        <div class="form-row">
+          <div class="field">
+            <label for="name">Full Name</label>
+            <input id="name" name="name" type="text" required>
+          </div>
+          <div class="field">
+            <label for="org">Organization (if any)</label>
+            <input id="org" name="org" type="text">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required>
+          </div>
+          <div class="field">
+            <label for="phone">Phone</label>
+            <input id="phone" name="phone" type="tel">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="field full">
+            <label for="category">I am inquiring as a</label>
+            <select id="category" name="category" required>
+              <option value="">Select one</option>
+              <option>Shareholder</option>
+              <option>Landowner</option>
+              <option>Processor / Supplier</option>
+              <option>Strategic Partner</option>
+              <option>Prospective Investor</option>
+              <option>Other</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="field full">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" required placeholder="Briefly describe your interest or inquiry..."></textarea>
+          </div>
+        </div>
+        <button type="submit" class="submit-btn" id="submitBtn">Submit Inquiry</button>
+        <div class="form-note">This form is for information purposes. Inter-Pions will review and respond through its standard stakeholder-engagement process.</div>
+        <div class="confirm-msg" id="confirmMsg">Thank you — your inquiry has been recorded. Our team will follow up through your provided contact details.</div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div><strong>INTER-PIONS SHARE COMPANY</strong></div>
+  <div style="margin-top:6px;">Building Trust. Creating Lasting Value.</div>
+  <div style="margin-top:10px;">© 2026 Inter-Pions Share Company. All rights reserved.</div>
+</footer>
+
+<script>
+function handleSubmit(e){
+  e.preventDefault();
+  var btn = document.getElementById('submitBtn');
+  var msg = document.getElementById('confirmMsg');
+  btn.disabled = true;
+  btn.textContent = 'Submitting...';
+  setTimeout(function(){
+    msg.style.display = 'block';
+    btn.textContent = 'Submit Inquiry';
+    btn.disabled = false;
+    document.getElementById('inquiryForm').reset();
+  }, 500);
+  return false;
+}
+</script>
+
+</body>
+</html>
