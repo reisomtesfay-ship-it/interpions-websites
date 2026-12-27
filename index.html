@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="claude:search" content="Inter-Pions Share Company corporate site: institutional overview, governance, 7-test opportunity matrix, Real Estate and Dairy research priorities, Energy and Technology exploration areas, and a stakeholder inquiry form for shareholders, landowners, processors and partners in Addis Ababa.">
 <style>
-:root{<div id="mobilenav" style="display:none;" class="mobilenav"></div>
+:root{
   --navy:#0b1f3a;
   --navy-deep:#071428;
   --gold:#c9972e;
@@ -302,7 +302,7 @@ footer strong{color:#e3b655;}
     </nav>
     <button class="navtoggle" onclick="document.getElementById('mobilenav').classList.toggle('open')">Menu</button>
   </div>
-  <div id="mobilenav" style="display:none;" class="mobilenav"></div>
+  <div id="mobilenav" class="mobilenav" onclick="this.classList.remove('open')"><style>#mobilenav{display:none}#mobilenav.open{display:flex;flex-wrap:wrap;gap:16px;padding:12px 24px;position:relative;z-index:2}#mobilenav a{color:#fff;text-decoration:underline}</style><a href="#who">Who We Are</a><a href="#governance">Governance</a><a href="#focus">Strategic Focus</a><a href="#contact">Inquiries</a></div>
   <div class="hero">
     <div class="motto">Building Trust. Creating Lasting Value.</div>
     <h1>Inter-Pions Share Company</h1>
@@ -530,6 +530,6 @@ function handleSubmit(e){
   return false;
 }
 </script>
-
+<script>(function(){var m=document.getElementById('mobilenav'),b=document.querySelector('.navtoggle');if(!m||!b)return;m.innerHTML='<a href="#who">Who We Are</a><a href="#governance">Governance</a><a href="#focus">Strategic Focus</a><a href="#contact">Inquiries</a>';Object.assign(m.style,{display:'none',flexWrap:'wrap',gap:'16px',padding:'12px 24px',position:'relative',zIndex:'2'});m.querySelectorAll('a').forEach(function(a){a.style.color='#fff';a.style.textDecoration='underline';});b.setAttribute('aria-controls','mobilenav');b.setAttribute('aria-expanded','false');function close(){m.classList.remove('open');m.style.display='none';b.setAttribute('aria-expanded','false');}b.addEventListener('click',function(){var open=m.classList.contains('open');m.style.display=open?'flex':'none';b.setAttribute('aria-expanded',String(open));});m.addEventListener('click',function(e){if(e.target.closest('a'))close();});window.addEventListener('resize',function(){if(innerWidth>860)close();});})();</script>
 </body>
 </html>
